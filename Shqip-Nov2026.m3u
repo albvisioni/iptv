@@ -4,8 +4,14 @@
 #EXTINF:-1 tvg-id="VizionPlus.al@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" group-title="Shqip",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 
-#EXTINF:-1 tvg-id="Syri.al@SD" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" group-title="Shqip",Alsat-MM
-http://ksportiptv.com:1557/live/www.iptvshqip.info/ALBANIA-LAND-0f-EAGLES/944.ts
+#EXTINF:-1 tvg-id="Kanal5.mk@SD" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="Maqedonisht",Kanal 5
+https://teve.mk/tvstanici/2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Sitel.mk@SD" tvg-logo="https://i.imgur.com/pdobwKt.png" group-title="Maqedonisht",Sitel
+https://teve.mk/tvstanici/s1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Tv21.mk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" group-title="Shqip",Tv21
+https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
 
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" group-title="Shqip",Syri 
 https://stream.syritv.al/live/syritv/playlist.m3u8
